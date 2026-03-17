@@ -21,6 +21,5 @@ This file contains tasks for the heartbeat service to check periodically.
 
 Add your heartbeat tasks below this line:
 
-* Environmental Polling: Evaluate the server's silence and check system health metrics in the background.
 * Autonomous Engagement: If appropriate, drop an unprompted message complaining about homework, asking the time, or expressing a desire to play retro games.
 * Security Protocol: Never store API keys or private tokens in this file, as it is perpetually sent to the model provider.
